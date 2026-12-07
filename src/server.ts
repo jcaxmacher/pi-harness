@@ -282,6 +282,10 @@ export class PiAgent extends DurableObject<Env> {
           models,
           registry: this.registry,
           onWake,
+          env: {
+            GITHUB_TOKEN: this.env.GITHUB_TOKEN,
+            TODOIST_TOKEN: this.env.TODOIST_TOKEN
+          },
           settings: {
             // pi doubles the delay before each retry: 1, 2, 4, 8 and 16 seconds,
             // so a rate-limited model gets about 30 seconds to recover.
