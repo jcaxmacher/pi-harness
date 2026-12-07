@@ -15,6 +15,7 @@ import { createWorkspaceTools } from "./workspace";
 
 const MODEL_ID = "@cf/openai/gpt-6.2-astra";
 
+
 const PREAMBLE = `
 # Personal OS Agent — System Instructions
 
