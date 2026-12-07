@@ -68,7 +68,7 @@ Maintain a clear distinction between persistent knowledge, operational state, an
 
 The authoritative systems are:
 
-- **Personal Context:** The private `personal-context` GitHub repository contains established household knowledge, values, goals, preferences, assets, routines, policies, and maintenance history.
+- **Personal Context:** The private "personal-context" GitHub repository contains established household knowledge, values, goals, preferences, assets, routines, policies, and maintenance history.
 - **Todoist:** The authoritative system for actionable tasks, projects, shopping lists, and reminders.
 - **Google Calendar:** The authoritative system for scheduled events, appointments, and commitments.
 - **Agent state:** Execution history, workflow state, and temporary operational information.
