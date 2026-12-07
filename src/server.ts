@@ -13,7 +13,8 @@ import { WebSockets } from "agents/websockets";
 import { PiSessionSockets } from "./sockets";
 import { createWorkspaceTools } from "./workspace";
 
-const MODEL_ID = "@cf/openai/gpt-6.2-astra";
+const MODEL_ID = "@cf/anthropic/claude-opus-5";
+//"@cf/openai/gpt-6.2-astra";
 
 
 const PREAMBLE = `
